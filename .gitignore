@@ -1,0 +1,4 @@
+.env
+venv/
+data/raw/
+SETUP_GUIDE.md
