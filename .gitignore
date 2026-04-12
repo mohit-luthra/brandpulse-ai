@@ -2,3 +2,8 @@
 venv/
 data/raw/
 SETUP_GUIDE.md
+brandpulse/models/sentiment/model.safetensors
+brandpulse/models/sentiment/training_args.bin
+brandpulse/__pycache__/
+brandpulse/api/__pycache__/
+brandpulse/pipeline/__pycache__/
